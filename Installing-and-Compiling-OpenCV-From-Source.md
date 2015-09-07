@@ -6,12 +6,17 @@ There are plenty of examples online about installing OpenCV and compiling, but t
 * Version: **OpenCV 3.0.0**
 * Compiler: **Visual Studio 2010, 2012, or 2013**
 * OS: **Windows 7**
-* Date of writing: **September 2015**
+* Date of this writing: **September 2015**
 
-## Your Options
+Before proceeding you should obtain Visual Studio.
+
+For reference see the Visual Studio [version history](https://en.wikipedia.org/wiki/Microsoft_Visual_Studio#History).
+
+## Options for Getting OpenCV 3.0.0
 There are at least three ways that you can use OpenCV 3.0.0 on Windows:
 
-1) Use the precompiled binaries for OpenCV version 3.0 from the [Downloads Page](http://opencv.org/downloads.html).  You can then start writing OpenCV code right away, but your functionality has some limitations.
+### Precompiled Binaries
+Precompiled binaries for OpenCV version 3.0 are available on the [Downloads Page](http://opencv.org/downloads.html).  You can then start writing OpenCV code right away, but your functionality has some limitations.
 
 **Included**
 * binaries for Visual Studio 2012 (vc11) or Visual Studio 2013 (vc12) only, not VS 2010.
@@ -22,8 +27,6 @@ There are at least three ways that you can use OpenCV 3.0.0 on Windows:
 * support for the OpenCV visualization module.
 * 
 
-
-1. 
 
 Details for these options are provided below.
 
