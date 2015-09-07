@@ -75,7 +75,7 @@ You have an OpenCV application that won't build or run.
 * Right click on the project in the File Explorer window in Visual Studio.
 * Choose the tabs and properties as shown below and provide the information into the Additional Settings column.
 
-**WARNING** Change x86 to x64 for 64-bit builds, vc11 to vc12 for Visual Studio 2013, and remove the "d" from the lib filenames for release builds.
+**WARNING** Change x86 to x64 for 64-bit builds, vc11 to vc12 for Visual Studio 2013, and pick the release or debug lib files as appropriate.
 
 <table>
 <tr>
