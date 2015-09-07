@@ -40,9 +40,16 @@ The OpenCV Tutorials > Introduction to OpenCV > [Installation in Windows](http:/
 * Support for OpenCV contributed modules
 
 ### Compile From Source (Clone Source from Git)
+This is the way to go if you really want to be an OpenCV power user.  The full download of OpenCV can be found on github at [Itseez](https://github.com/Itseez).  This is the most powerful way of using OpenCV, but also takes the most effort to get working (although it isn't much harder than the other "Compile from Source" options).
 
+Most significantly, the Itseez page has multiple repositories including "opencv" (the basics) and "opencv-contrib" (the contributed functionality).
 
-Details for employing these three options are provided below.
+**Included**
+Everything.
+
+**Excluded**
+Nothing.
+
 
 ## Requirements & Prerequisites
 * Install one of Visual Studio 2010, 2012, or 2013.
