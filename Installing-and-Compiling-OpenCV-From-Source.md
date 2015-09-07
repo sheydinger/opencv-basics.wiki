@@ -8,27 +8,29 @@ There are plenty of examples online about installing OpenCV and compiling, but t
 * OS: **Windows 7**
 * Date of this writing: **September 2015**
 
-Before proceeding you should obtain Visual Studio.
-
-For reference see the Visual Studio [version history](https://en.wikipedia.org/wiki/Microsoft_Visual_Studio#History).
+Before proceeding you should obtain Visual Studio from the [Microsoft Download Center](http://www.microsoft.com/en-us/download/windows.aspx).  For reference see the Visual Studio [version history](https://en.wikipedia.org/wiki/Microsoft_Visual_Studio#History).
 
 ## Options for Getting OpenCV 3.0.0
 There are at least three ways that you can use OpenCV 3.0.0 on Windows:
 
 ### Precompiled Binaries
-Precompiled binaries for OpenCV version 3.0 are available on the [Downloads Page](http://opencv.org/downloads.html).  You can then start writing OpenCV code right away, but your functionality has some limitations.
+Precompiled binaries for OpenCV version 3.0 are available on the [OpenCV Downloads Page](http://opencv.org/downloads.html).  With them you can start writing OpenCV code right away, but your functionality has some limitations.  The OpenCV Tutorials > Introduction to OpenCV > [Installation in Windows](http://docs.opencv.org/3.0.0/d3/d52/tutorial_windows_install.html) page provides instructions for installation using the prebuilt binaries.
 
 **Included**
-* binaries for Visual Studio 2012 (vc11) or Visual Studio 2013 (vc12) only, not VS 2010.
-* binaries for Debug and Release modes.
-* binaries for 32-bit and 64-bit applications.
+* Binaries for Visual Studio 2012 (vc11) or Visual Studio 2013 (vc12) only.
+* Binaries for Debug and Release modes.
+* Binaries for 32-bit and 64-bit applications.
 
 **Not Included**
-* support for the OpenCV visualization module.
-* 
+* Support for the OpenCV visualization module.
+* Binaries for Visual Studio 2010.
+
+## Compile From Source (Simple Method)
 
 
-Details for these options are provided below.
+## Compile From Source (Full Method)
+
+Details for employing these three options are provided below.
 
 ## Requirements & Prerequisites
 * Install one of Visual Studio 2010, 2012, or 2013.
