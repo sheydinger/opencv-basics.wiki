@@ -49,7 +49,7 @@ Each of the vc11 and vc12 directories contain:
         \opencv_world300.lib
         \opencv_world300d.lib
 
-The .dll and .lib files that end with "d" are debug versions.  The files without "d" at the end are release versions.
+The .dll and .lib files that end with "d" are debug versions.  The files without "d" at the end are release versions.  The functionality of all of the modules supported by pre-built binaries is included in the single easy to use "world" files.
 
 
 ### 4. Set the PATH variable
@@ -78,33 +78,14 @@ You have an OpenCV application that won't build or run.
 
 **WARNING** Change x86 to x64 for 64-bit builds, vc11 to vc12 for Visual Studio 2013, and pick the release or debug lib files as appropriate.
 
-<table>
-<tr>
-<td>Property</td>
-<td>Additional Setting</td>
-</tr>
 
-<tr>
-<td>C/C++, Additional Include Directories</td>
-<td>C:\opencv-3.0.0\build\include</td>
-</tr>
+| Property       | Additional Setting          |
+| ------------- |------------|
+| C/C++, Additional Include Directories|C:\opencv-3.0.0\build\include |
+| Linker, General, Additional Library Directories     | C:\opencv-3.0.0\build\x86\vc11\lib |
+| Linker, Input, Additional Dependencies | opencv_ts300d.lib<br />opencv_world300d.lib<br /><br />or<br /><br />opencv_ts300.lib<br />opencv_world300.lib  |
+| Debugging, Environment                 | PATH=C:\opencv-3.0.0\build\x86\vc11\bin;%PATH%      |
 
-<tr>
-<td>Linker, General, Additional Library Directories</td>
-<td>C:\opencv-3.0.0\build\x86\vc11\lib</td>
-</tr>
-
-<tr>
-<td>Linker, Input, Additional Dependencies</td>
-<td>opencv_ts300d.lib<br />opencv_world300d.lib<br /><br />or<br /><br />opencv_ts300.lib<br />opencv_world300.lib</td>
-</tr>
-
-<tr>
-<td>Debugging, Environment</td>
-<td>PATH=C:\opencv-3.0.0\build\x86\vc11\bin;%PATH%</td>
-</tr>
-
-</table>
  	
 **Result**  
 Your app should work!
