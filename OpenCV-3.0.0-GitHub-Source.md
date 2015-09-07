@@ -63,27 +63,62 @@ Here we use CMAKE to create a Visual Studio solution file that tells Visual Stud
 * - Where is the source code: C:/opencv-fromGit/opencv
 * - Where to build the binaries: C:/opencv-fromGit/opencv/MyBuild_vs2010_x86_300
 * - Press Configure.  Use the generator "Visual Studio 10 2010" and "default native compilers".
-* Press Configure and wait.
 * Change OPENCV_EXTRA_MODULES_PATH to c:\opencv-fromGit\opencv_contrib\modules.
 * OPTIONAL: Check that the VTK_DIR file points to your local VTK binaries. 
 * Press Configure (again).
 * Press Generate.
 
-_Note that the Itseez [Itseez Git page](https://github.com/Itseez) has an opencv_extra repository.  However, the OPENCV_EXTRA_MODULES_PATH field should point to opencv_contrib, not opencv_extra.  OpenCV apparently moves things around between versions._
+**Important Notes**
+* _Note that the Itseez [Itseez Git page](https://github.com/Itseez) has an opencv_extra repository.  However, the OPENCV_EXTRA_MODULES_PATH field should point to opencv_contrib, not opencv_extra.  OpenCV apparently moves things around between versions._
 
-After the first Configure step you only have BUILD_opencv_* fields for the main OpenCV modules.  You don't see BUILD_opencv_* for the extra modules until you specify the OPENCV_EXTRA_MODULES_PATH and configure the second time.
+* After the first Configure step you only have BUILD_opencv_* fields for the main OpenCV modules.  You don't see BUILD_opencv_* for the extra modules until you specify the OPENCV_EXTRA_MODULES_PATH and configure the second time.
 
-If you have downloaded and compiled the Visualization Toolkit you can also build the OpenCV viz module by providing the path in the VTK_DIR field.  
+* If you have downloaded and compiled the Visualization Toolkit you can also build the OpenCV viz module by providing the path in the VTK_DIR field.  
 
-By default the configuration does NOT build the convenient opencv_world, rather building all modules independently.  I have the VTK and compile the viz module, and the opencv_world build doesn't appear to work when using the viz module so I recommend not selecting BUILD_opencv_world.
+* By default the configuration does NOT build the convenient opencv_world, rather building all modules independently.  I have the VTK and compile the viz module, and the opencv_world build doesn't appear to work when using the viz module so I recommend not selecting BUILD_opencv_world.
 
-**Results**
+* The CMAKE variable CMAKE_INSTALL_PREFIX indicates where OpenCV will be "installed", C:/opencv-fromGit/opencv/MyBuild_VS12_2013_x86_300/install.
+
+**Results**  
 You should have a file c:\opencv-fromGit\MyBuild_vs2010_x86_300\OpenCV.sln.  Though you have cloned two repositories, opencv and opencv_contrib, the single OpenCV.sln is sufficient to compile from both repositories.
 
 
 ### 4. Compile OpenCV in Visual Studio
 
-**To Do**
+I've compiled source from Git using VS2010 and VS2013.  There are some compile errors when using VS2010 to compile the extra modules.  The build works flawlessly with VS2013.
+
+**To Do**  
 * Open Visual Studio Express 2010.
 * File > Open project/Solutoin > C:\opencv-fromGit\opencv\MyBuild_vs2010_x86_300\OpenCV.sln.
 * Right click on the ALL_BUILD project and choose Build.  Do this for both Debug and Release modes.
+
+**Results**  
+The build produces the following:
+* .lib Files - c:\opencv-fromGit\opencv\MyBuild_vs2010_x86_300\lib\Release and \Debug.  See a list below.
+* .dll Files - c:\opencv-fromGit\opencv\MyBuild_vs2010_x86_300\bin\Release and \Debug.
+* .exe files - c:\opencv-fromGit\opencv\MyBuild_vs2010_x86_300\bin\Release and \Debug.
+
+
+
+### "Install" OpenCV
+
+To use OpenCV you should "install" it, which for OpenCV (and most other projects that I've used and compiled with CMAKE) that all of the .lib, .dll and include files are collected and copied to a suitable directory structure.
+
+The location of the "install" directory is provided by the CMAKE variable CMAKE_INSTALL_PREFIX and defaulted to C:/opencv-fromGit/opencv/MyBuild_VS12_2013_x86_300/install.
+
+**To Do**  
+* In Visual Studio, right click on the INSTALL project and choose Build.
+
+**Results**  
+"Building" the INSTALL project means the files are copied to the location specified by CMAKE_INSTALL_PREFIX.
+
+
+| Debug | Release |
+| ------------- |------------|
+| opencv_aruco300d.lib<br />opencv_bgsegm300d.lib<br />opencv_bioinspired300d.lib<br />opencv_calib3d300d.lib<br />opencv_ccalib300d.lib<br />opencv_core300d.lib<br />opencv_datasets300d.lib<br />opencv_dpm300d.lib<br />opencv_face300d.lib<br />opencv_features2d300d.lib<br />opencv_flann300d.lib<br />opencv_hal300d.lib<br />opencv_highgui300d.lib<br />opencv_imgcodecs300d.lib<br />opencv_imgproc300d.lib<br />opencv_line_descriptor300d.lib<br />opencv_ml300d.lib<br />opencv_objdetect300d.lib<br />opencv_optflow300d.lib<br />opencv_photo300d.lib<br />opencv_reg300d.lib<br />opencv_rgbd300d.lib<br />opencv_saliency300d.lib<br />opencv_shape300d.lib<br />opencv_stereo300d.lib<br />opencv_stitching300d.lib<br />opencv_superres300d.lib<br />opencv_surface_matching300d.lib<br />opencv_text300d.lib<br />opencv_tracking300d.lib<br />opencv_ts300d.lib<br />opencv_video300d.lib<br />opencv_videoio300d.lib<br />opencv_videostab300d.lib<br />opencv_xfeatures2d300d.lib<br />opencv_ximgproc300d.lib<br />opencv_xobjdetect300d.lib<br />opencv_xphoto300d.lib<br /> | opencv_aruco300.lib<br />opencv_bgsegm300.lib<br />opencv_bioinspired300.lib<br />opencv_calib3d300.lib<br />opencv_ccalib300.lib<br />opencv_core300.lib<br />opencv_datasets300.lib<br />opencv_dpm300.lib<br />opencv_face300.lib<br />opencv_features2d300.lib<br />opencv_flann300.lib<br />opencv_hal300.lib<br />opencv_highgui300.lib<br />opencv_imgcodecs300.lib<br />opencv_imgproc300.lib<br />opencv_line_descriptor300.lib<br />opencv_ml300.lib<br />opencv_objdetect300.lib<br />opencv_optflow300.lib<br >opencv_photo300.lib<br />opencv_reg300.lib<br />opencv_rgbd300.lib<br />opencv_saliency300.lib<br />opencv_shape300.lib<br />opencv_stereo300.lib<br />opencv_stitching300.lib<br />opencv_superres300.lib<br />opencv_surface_matching300.lib<br />opencv_text300.lib<br />opencv_tracking300.lib<br />opencv_ts300.lib<br />opencv_video300.lib<br />opencv_videoio300.lib<br />opencv_videostab300.lib<br />opencv_xfeatures2d300.lib<br />opencv_ximgproc300.lib<br />opencv_xobjdetect300.lib<br />opencv_xphoto300.lib |
+
+
+
+
+
+  
