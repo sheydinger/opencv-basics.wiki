@@ -1,5 +1,9 @@
 # Installation
-The OpenCV [Installation in Windows](http://docs.opencv.org/3.0.0/d3/d52/tutorial_windows_install.html) page includes instructions for "Installation by Using the Pre-Built Libraries".  However, I recommend the following instructions as an alternative because they are more detailed and have some recommendations (my opinion) regarding best practices, particularly when you have multiple versions installed on one computer.
+The OpenCV [Installation in Windows](http://docs.opencv.org/3.0.0/d3/d52/tutorial_windows_install.html) page includes instructions for "Installation by Using the Pre-Built Libraries".  However, I recommend the following instructions as an alternative because they are more detailed.
+
+As an active  and have some recommendations (my opinion) regarding best practices, particularly when you have multiple versions of OpenCV installed on one computer.
+
+
 
 ### 1. Download
 **To Do**  
