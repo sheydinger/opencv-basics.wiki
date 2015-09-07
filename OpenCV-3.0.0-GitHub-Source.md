@@ -15,7 +15,7 @@ Below you'll obtain a local copy of source for both the base opencv and opencv_c
 * git clone https://github.com/Itseez/opencv_contrib.git
 
 **Results**  
-The last two steps clone two different repositories to your system, including the basic OpenCV modules and the contributed modules, respectively.  The opencv.git clone is comparable to the source that you get when you download the pre-built Windows binaries.  Since a local Git clone contains all versions of a repository, the clones contain source for all versions of OpenCV.
+The last two steps clone two different repositories to your system, including the main OpenCV modules and the extra modules, respectively.  The opencv.git clone is comparable to the source that you get when you download the pre-built Windows binaries.  Since a local Git clone contains all versions of a repository, the clones contain source for all versions of OpenCV.
 
 Note the resulting directory structure:
 
@@ -30,7 +30,14 @@ Note the resulting directory structure:
                 \cpp
                 \data
                 <more>
+        \opencv_contrib
+            .git
+            \modules
+            \samples
 
+The modules included in the repositories for version 3.0.0 are:
+* **opencv**: calib3d, core, cuda*, features2d, flann, hal, highgui, imgcodecs, imgproc, java, ml, objdetect, photo, python, shape, stitching, superres, ts, video, videoio, videostab, viz, world
+* **opencv_contrib**: adas, aruco, bgsegm, bioinspired, ccalib, contrib_world, cvv, datasets, datasetstools, dpm, face, line_descriptor, matlab, optflow, reg, rgbd, saliency, stereo, structured_light, surface_matching, text, tracking, xfeatures2d, ximgproc, xobjdetect, xphoto
 
 ### 2. Checkout version 3.0.0
 
@@ -46,7 +53,7 @@ The \opencv and \opencv_contrib directories contain checked out source for a spe
 
 
 
-### Create OpenCV.sln
+### 3. Create OpenCV.sln
 
 Here we use CMAKE to create a Visual Studio solution file that tells Visual Studio how to compile OpenCV.  Below I suggest a best practice of using a path name for the resulting binaries that includes the version of Visual Studio, processor type (x86 or x64) and OpenCV version (3.0.0) for which the .sln file was generated.
 
@@ -69,7 +76,7 @@ If you have downloaded and compiled the Visualization Toolkit you can also build
 You should have a file c:\opencv-fromGit\MyBuild_vs2010_x86_300\OpenCV.sln.  Though you have cloned two repositories, opencv and opencv_contrib, the single OpenCV.sln is sufficient to compile from both repositories.
 
 
-### Compile OpenCV in Visual Studio
+### 4. Compile OpenCV in Visual Studio
 
 **To Do**
 * Open Visual Studio Express 2010.
