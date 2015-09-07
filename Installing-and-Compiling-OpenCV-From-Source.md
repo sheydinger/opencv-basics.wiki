@@ -42,13 +42,13 @@ The OpenCV Tutorials > Introduction to OpenCV > [Installation in Windows](http:/
 ### Compile From Source (Clone Source from Git)
 This is the way to go if you really want to be an OpenCV power user.  The full download of OpenCV can be found on github at [Itseez](https://github.com/Itseez).  This is the most powerful way of using OpenCV, but also takes the most effort to get working (although it isn't much harder than the other "Compile from Source" options).
 
-Most significantly, the Itseez page has multiple repositories including "opencv" (the basics) and "opencv-contrib" (the contributed functionality).
+Most significantly, the Itseez page has multiple repositories including "opencv" (the basics) and "opencv-contrib" (the contributed functionality).  A clone of the OpenCV repository contains ALL versions of OpenCV so once you have cloned it you must "checkout" the 3.0.0 tag locally.  Then you can build OpenCV 3.0.0.
 
 **Included**
-Everything.
+* Everything.
 
 **Excluded**
-Nothing.
+* Nothing.
 
 
 ## Requirements & Prerequisites
