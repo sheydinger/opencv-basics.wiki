@@ -17,6 +17,19 @@ Below you'll obtain a local copy of source for both the base opencv and opencv_c
 **Results**  
 The last two steps clone two different repositories to your system, including the main OpenCV modules and the extra modules, respectively.  The opencv.git clone is comparable to the source that you get when you download the pre-built Windows binaries.  Since a local Git clone contains all versions of a repository, the clones contain source for all versions of OpenCV.
 
+
+### 2. Checkout version 3.0.0
+
+The \opencv and \opencv_contrib directories contain checked out source for a specific version of OpenCV.  We want specifically 3.0.0.  To determine the versions of opencv and opencv_contrib that are available in the clone you can use the `git tag` git command.  Notably, the opencv_contrib clone includes only 3.0.0, 3.0.0-rc1 and 3.0.0-beta.  To checkout version 3.0.0 do the following:
+
+**To Do**
+* cd c:\opencv-fromGit\opencv
+* git checkout 3.0.0
+* cd c:\opencv-fromGit\opencv_contrib
+* git checkout 3.0.0
+
+**Results**
+
 Note the resulting directory structure:
 
     c:\opencv-fromGit
@@ -39,19 +52,7 @@ The modules included in the repositories for version 3.0.0 are:
 * **opencv**: calib3d, core, cuda*, features2d, flann, hal, highgui, imgcodecs, imgproc, java, ml, objdetect, photo, python, shape, stitching, superres, ts, video, videoio, videostab, viz, world
 * **opencv_contrib**: adas, aruco, bgsegm, bioinspired, ccalib, contrib_world, cvv, datasets, datasetstools, dpm, face, line_descriptor, matlab, optflow, reg, rgbd, saliency, stereo, structured_light, surface_matching, text, tracking, xfeatures2d, ximgproc, xobjdetect, xphoto
 
-### 2. Checkout version 3.0.0
-
-The \opencv and \opencv_contrib directories contain checked out source for a specific version of OpenCV.  We want specifically 3.0.0.  To determine the versions of opencv and opencv_contrib that are available in the clone you can use the `git tag` git command.  To checkout 3.0.0 do the following:
-
-**To Do**
-* cd c:\opencv-fromGit\opencv
-* git checkout 3.0.0
-* cd c:\opencv-fromGit\opencv_contrib
-* git checkout 3.0.0
-
-**Results**
-
-
+Compare these with [OpenCV 3.0.0 Documentation](http://docs.opencv.org/3.0.0/).
 
 ### 3. Create OpenCV.sln
 
@@ -82,4 +83,3 @@ You should have a file c:\opencv-fromGit\MyBuild_vs2010_x86_300\OpenCV.sln.  Tho
 * Open Visual Studio Express 2010.
 * File > Open project/Solutoin > C:\opencv-fromGit\opencv\MyBuild_vs2010_x86_300\OpenCV.sln.
 * Right click on the ALL_BUILD project and choose Build.  Do this for both Debug and Release modes.
-
