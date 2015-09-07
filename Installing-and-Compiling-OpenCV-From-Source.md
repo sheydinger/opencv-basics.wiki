@@ -8,7 +8,7 @@ There are plenty of examples online about installing OpenCV and compiling, but t
 * OS: **Windows 7**
 * Date of this writing: **September 2015**
 
-Before proceeding you should obtain Visual Studio from the [Microsoft Download Center](http://www.microsoft.com/en-us/download/windows.aspx).  For reference see the Visual Studio [version history](https://en.wikipedia.org/wiki/Microsoft_Visual_Studio#History).
+Before proceeding you should obtain Visual Studio from the [Microsoft Download Center](http://www.microsoft.com/en-us/download/windows.aspx).  For reference see the Visual Studio [version history](https://en.wikipedia.org/wiki/Microsoft_Visual_Studio#History).  (I use Visual Studio Express 2010.)
 
 ## Options for Getting OpenCV 3.0.0
 There are at least three ways that you can use OpenCV 3.0.0 on Windows:
@@ -21,14 +21,26 @@ Precompiled binaries for OpenCV version 3.0 are available on the [OpenCV Downloa
 * Binaries for Debug and Release modes.
 * Binaries for 32-bit and 64-bit applications.
 
-**Not Included**
+**Excluded**
 * Support for the OpenCV visualization module.
+* Support for the OpenCV contributed modules.
 * Binaries for Visual Studio 2010.
 
-## Compile From Source (Simple Method)
+### Compile From Source (Simple Method)
 
+When you click "OpenCV for Windows" from the OpenCV [Downloads](http://opencv.org/downloads.html) page you get the prebuilt binaries plus OpenCV source for some, but not all, OpenCV modules.  Compiling from source enables you to step into OpenCV source code when testing your applications and to compile with Visual Studio 2010.  Also, you can build the visualization module (if you have also have downloaded and built the Visualization Toolkit, VTK) that doesn't come with the prebuilt binaries.
 
-## Compile From Source (Full Method)
+The OpenCV Tutorials > Introduction to OpenCV > [Installation in Windows](http://docs.opencv.org/3.0.0/d3/d52/tutorial_windows_install.html) page provides instructions for building from source in addition to using the prebuilt binaries.
+
+**Included**
+* Ability to build OpenCV binaries using Visual Studio 2010.
+* Ability to build the visualization module.
+
+**Excluded**
+* Support for OpenCV contributed modules
+
+### Compile From Source (Clone Source from Git)
+
 
 Details for employing these three options are provided below.
 
