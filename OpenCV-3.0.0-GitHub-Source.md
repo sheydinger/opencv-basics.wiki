@@ -60,18 +60,22 @@ Here we use CMAKE to create a Visual Studio solution file that tells Visual Stud
 
 **To Do**
 * Open the CMAKE GUI and specify the following:
-* - Where is the source code: C:\opencv-fromGit\opencv
-* - Where to build the binaries: C:\opencv-fromGit\opencv\MyBuild_vs2010_x86_300
-* - Current Generator: Visual Studio 10 2010
+* - Where is the source code: C:/opencv-fromGit/opencv
+* - Where to build the binaries: C:/opencv-fromGit/opencv/MyBuild_vs2010_x86_300
+* - Press Configure.  Use the generator "Visual Studio 10 2010" and "default native compilers".
 * Press Configure and wait.
 * Change OPENCV_EXTRA_MODULES_PATH to c:\opencv-fromGit\opencv_contrib\modules.
 * OPTIONAL: Check that the VTK_DIR file points to your local VTK binaries. 
 * Press Configure (again).
 * Press Generate.
 
-_Note that the Itseez [Itseez Git page](https://github.com/Itseez) has an opencv_extra repository.  However, the OPENCV_EXTRA_MODULES_PATH field should point to opencv_contrib, not opencv_extra._
+_Note that the Itseez [Itseez Git page](https://github.com/Itseez) has an opencv_extra repository.  However, the OPENCV_EXTRA_MODULES_PATH field should point to opencv_contrib, not opencv_extra.  OpenCV apparently moves things around between versions._
 
-If you have downloaded and compiled the Visualization Toolkit you can also build the OpenCV viz module by providing the path in the VTK_DIR field.
+After the first Configure step you only have BUILD_opencv_* fields for the main OpenCV modules.  You don't see BUILD_opencv_* for the extra modules until you specify the OPENCV_EXTRA_MODULES_PATH and configure the second time.
+
+If you have downloaded and compiled the Visualization Toolkit you can also build the OpenCV viz module by providing the path in the VTK_DIR field.  
+
+By default the configuration does NOT build the convenient opencv_world, rather building all modules independently.  I have the VTK and compile the viz module, and the opencv_world build doesn't appear to work when using the viz module.
 
 **Results**
 You should have a file c:\opencv-fromGit\MyBuild_vs2010_x86_300\OpenCV.sln.  Though you have cloned two repositories, opencv and opencv_contrib, the single OpenCV.sln is sufficient to compile from both repositories.
