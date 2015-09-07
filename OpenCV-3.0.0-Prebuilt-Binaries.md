@@ -76,6 +76,39 @@ You have an OpenCV application that won't build or run.
 * Choose the tabs and properties as shown below and provide the information into the Additional Settings column.
 
 
+<table>
+<tr>
+<td>Property</td>
+<td>Additional Setting</td>
+</tr>
+
+<tr>
+<td>C/C++, Additional Include Directories</td>
+<td>C:\opencv-3.0.0\build\include</td>
+</tr>
+
+<tr>
+<td>Linker, General, Additional Library Directories</td>
+<td>C:\opencv-3.0.0\build\x86\vc11\lib</td>
+</tr>
+
+<tr>
+<td>Linker, Input, Additional Dependencies</td>
+<td>opencv_ts300d.lib<br />opencv_world300d.lib</td>
+</tr>
+
+<tr>
+<td>Debugging, Environment</td>
+<td>PATH=C:\opencv-3.0.0\build\x86\vc11\bin;%PATH%</td>
+</tr>
+
+</table>
+ 	
+ 	
+ 	
+
+ 
+	
 
 
 
