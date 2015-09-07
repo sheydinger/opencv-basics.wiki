@@ -18,18 +18,34 @@ You have the file c:\\Users\\_username_\\Downloads\\opencv-3.0.0.exe.  It is a 2
 **Results**  
 You have a folder c:\\opencv on your hard drive.
 
-### 3. OPTIONAL: Rename the opencv folder
+### 3. Rename the opencv folder
+This step is optional.
+
 **To Do**  
 * Rename C:\\opencv to c:\\opencv-3.0.0
 
 **Results**  
-Your OpenCV folder is now specific to the version of OpenCV.  I recommended this in the case you eventually want to have multiple versions of OpenCV installed on your system.
+Your OpenCV folder is now specific to the version of OpenCV you just installed.  I recommended this in case you eventually want to have multiple versions of OpenCV installed on your system.
 
 The hierarchy of the folder is:
+
+
+<ul>
+<li>c:\\opencv-3.0.0</li>
+
+  <ul>
+  <li>
+    \build
+  </li>
+  </ul>
+
+</ul>
+  
+  
+\x64  
 
 
 ### 4. Set the PATH variable
 I recommend that you DO NOT do this!  The OpenCV website says you should because your application must be able to find the OpenCV dll's to run in Visual Studio.  However, if you want to have multiple versions installed later I recommend that you don't set the PATH variable from Windows.  Instead, I recommend setting it in Visual Studio.
 
 Of course, you may choose to use the OpenCV website recommended workflow and change the path.
-
