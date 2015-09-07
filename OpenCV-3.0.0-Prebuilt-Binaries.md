@@ -1,4 +1,6 @@
 # Installing OpenCV
+Note that the prebuilt binaries only support Visual Stdio 2012 and 2013, not 2010!  To use VS 2010 you need to compile OpenCV using Visual Studio 2010 (it's not that hard).
+
 The OpenCV [Installation in Windows](http://docs.opencv.org/3.0.0/d3/d52/tutorial_windows_install.html) page includes instructions for "Installation by Using the Pre-Built Libraries".  However, I use the following closely related but slightly different steps as an alternative as they make it easier to have multiple versions of OpenCV installed and used at the same time.
 
 ### 1. Download Prebuilt Binaries and Source
