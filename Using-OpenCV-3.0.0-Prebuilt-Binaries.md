@@ -1,14 +1,14 @@
 # Installation
 The OpenCV [Installation in Windows](http://docs.opencv.org/3.0.0/d3/d52/tutorial_windows_install.html) page includes instructions for "Installation by Using the Pre-Built Libraries".  However, I recommend the following instructions as an alternative because they are more detailed and have some recommendations (my opinion) regarding best practices, particularly when you have multiple versions installed on one computer.
 
-## 1. Download
+### 1. Download
 **To Do**  
 * Navigate to the OpenCV [Downloads](http://opencv.org/downloads.html) page and click "OpenCV for Windows" under Version 3.0.
 
 **Results**  
 You have the file c:\\Users\\_username_\\Downloads\\opencv-3.0.0.exe.  It is a 269MB download.
 
-## 2. Install
+### 2. Install
 **To Do**  
 * Run the opencv-3.0.0.exe file.
 * Specify the "Extract to" directory as: c:\\
@@ -16,10 +16,18 @@ You have the file c:\\Users\\_username_\\Downloads\\opencv-3.0.0.exe.  It is a 2
 **Results**  
 You have a folder c:\\opencv on your hard drive.
 
-## OPTIONAL: Rename the opencv folder
+### 3. OPTIONAL: Rename the opencv folder
 **To Do**  
 * Rename C:\\opencv to c:\\opencv-3.0.0
 
-**Results**
-Your OpenCV folder is now specific to the version of OpenCV.
+**Results**  
+Your OpenCV folder is now specific to the version of OpenCV.  I recommended this in the case you eventually want to have multiple versions of OpenCV installed on your system.
+
+The hierarchy of the folder is:
+
+
+### 4. Set the PATH variable
+I recommend that you DO NOT do this!  The OpenCV website says you should because your application must be able to find the OpenCV dll's to run in Visual Studio.  However, if you want to have multiple versions installed later I recommend that you don't set the PATH variable from Windows.  Instead, I recommend setting it in Visual Studio.
+
+Of course, you may choose to use the OpenCV website recommended workflow and change the path.
 
