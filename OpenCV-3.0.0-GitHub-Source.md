@@ -140,7 +140,6 @@ Now that OpenCV is installed you can make a Windows application.
 * Open Visual Studio and create a new project of type "Win32 Console Application".
 * Check "empty project" on the Addional Options tab.
 * Add a New Item, a C++ source file.
-* Add some code.  A simple example is included below.
 
 **Results**  
 You have an OpenCV application that won't build or run.
@@ -156,10 +155,10 @@ You have an OpenCV application that won't build or run.
 
 | Property       | Additional Setting          |
 | ------------- |------------|
-| C/C++, Additional Include Directories|C:\opencv-3.0.0\build\include |
-| Linker, General, Additional Library Directories     | C:\opencv-3.0.0\build\x86\vc11\lib |
-| Linker, Input, Additional Dependencies | opencv_ts300d.lib<br />opencv_world300d.lib<br /><br />or<br /><br />opencv_ts300.lib<br />opencv_world300.lib  |
-| Debugging, Environment                 | PATH=C:\opencv-3.0.0\build\x86\vc11\bin;%PATH%      |
+| C/C++, Additional Include Directories|C:\opencv-3.0.0-fromGit\opencv\MyBuild_vs2010_x86_300\install\include |
+| Linker, General, Additional Library Directories     | C:\opencv-3.0.0-fromGit\opencv\MyBuild_vs2010_x86_300\install\x86\vc11\lib |
+| Linker, Input, Additional Dependencies | Copy all of the *.lib files from the table below from either the debug or release column, as appropriate |
+| Debugging, Environment                 | PATH=C:\opencv-3.0.0-fromGit\opencv\MyBuild_vs2010_x86_300\install\x86\vc11\bin;%PATH%      |
 
  	
 **Result**  
