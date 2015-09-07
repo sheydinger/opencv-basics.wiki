@@ -8,7 +8,7 @@ There are plenty of examples online about installing OpenCV and compiling, but t
 * OS: **Windows 7**
 * Date of this writing: **September 2015**
 
-Before proceeding you should obtain Visual Studio from the [Microsoft Download Center](http://www.microsoft.com/en-us/download/windows.aspx).  For reference see the Visual Studio [version history](https://en.wikipedia.org/wiki/Microsoft_Visual_Studio#History).  (I use Visual Studio Express 2010.)
+Before proceeding you should obtain Visual Studio from the [Microsoft Download Center](http://www.microsoft.com/en-us/download/windows.aspx).  For reference see the Visual Studio [version history](https://en.wikipedia.org/wiki/Microsoft_Visual_Studio#History).  (I use Visual Studio Express 2010.)  Note that the Express Editions don't support (at least not easily if at all) building 64-bit applications.
 
 ## Options for Getting OpenCV 3.0.0
 There are at least three ways that you can use OpenCV 3.0.0 on Windows:
@@ -50,22 +50,3 @@ Most significantly, the Itseez page has multiple repositories including "opencv"
 **Excluded**
 * Nothing.
 
-
-## Requirements & Prerequisites
-* Install one of Visual Studio 2010, 2012, or 2013.
-
-### 32-bit vs. 64-bit Applications
-Visual Studio Express versions appear to support only 32-bit applications.  You'll need a full version to make 64-bit apps.  I only make 32 bit apps and haven't had any problems.
-
-### OpenCL Support
-If you step into some of the OpenCV source you'll see it try to use OpenCL.  You'll want an up to date laptop to use OpenCL.
-
-### OpenCV viz Module
-The viz module uses the Visualization Toolkit (VTK) to do 3D rendering.  The precompiled binaries don't include support for the viz module.  You'll need to download the VTK and compile OpenCV from source to use the viz module.
-
-If you want to use the 
-
-
-
-
-## OpenCV 3.0.0 Support for Visual Studio
