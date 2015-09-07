@@ -54,7 +54,9 @@ The modules included in the repositories for version 3.0.0 are:
 
 Compare these with [OpenCV 3.0.0 Documentation](http://docs.opencv.org/3.0.0/).
 
-### 3. Create OpenCV.sln
+# Compile OpenCV
+
+### 1. Create OpenCV.sln
 
 Here we use CMAKE to create a Visual Studio solution file that tells Visual Studio how to compile OpenCV.  Below I suggest a best practice of using a path name for the resulting binaries that includes the version of Visual Studio, processor type (x86 or x64) and OpenCV version (3.0.0) for which the .sln file was generated.
 
@@ -83,7 +85,7 @@ Here we use CMAKE to create a Visual Studio solution file that tells Visual Stud
 You should have a file c:\opencv-fromGit\MyBuild_vs2010_x86_300\OpenCV.sln.  Though you have cloned two repositories, opencv and opencv_contrib, the single OpenCV.sln is sufficient to compile from both repositories.
 
 
-### 4. Compile OpenCV in Visual Studio
+### 2. Compile OpenCV in Visual Studio
 
 I've compiled source from Git using VS2010 and VS2013.  There are some compile errors when using VS2010 to compile the extra modules.  The build works flawlessly with VS2013.
 
@@ -98,19 +100,33 @@ The build produces the following:
 * .dll Files - c:\opencv-fromGit\opencv\MyBuild_vs2010_x86_300\bin\Release and \Debug.
 * .exe files - c:\opencv-fromGit\opencv\MyBuild_vs2010_x86_300\bin\Release and \Debug.
 
+However, we won't be using the files from these locations and instead will rely on the "install" location.
 
-
-### "Install" OpenCV
+### 3. "Install" OpenCV
 
 To use OpenCV you should "install" it, which for OpenCV (and most other projects that I've used and compiled with CMAKE) that all of the .lib, .dll and include files are collected and copied to a suitable directory structure.
 
 The location of the "install" directory is provided by the CMAKE variable CMAKE_INSTALL_PREFIX and defaulted to C:/opencv-fromGit/opencv/MyBuild_VS12_2013_x86_300/install.
 
 **To Do**  
-* In Visual Studio, right click on the INSTALL project and choose Build.
+* In Visual Studio, right click on the INSTALL project and choose Build.  Repeat for both Debug and Install builds.
 
 **Results**  
-"Building" the INSTALL project means the files are copied to the location specified by CMAKE_INSTALL_PREFIX.
+"Building" the INSTALL project means the files are copied to the location specified by CMAKE_INSTALL_PREFIX.  The resulting directory structure includes:
+
+    c:\opencv-fromGit\opencv\MyBuild_vs2010_x86_300\install
+        \bin
+        \etc
+        \include
+            \opencv
+            \opencv2
+                \opencv.hpp
+        \x86
+            \vc10
+                \lib
+                    \*.lib
+                \bin
+                    \*.dll
 
 
 | Debug | Release |
@@ -118,6 +134,7 @@ The location of the "install" directory is provided by the CMAKE variable CMAKE_
 | opencv_aruco300d.lib<br />opencv_bgsegm300d.lib<br />opencv_bioinspired300d.lib<br />opencv_calib3d300d.lib<br />opencv_ccalib300d.lib<br />opencv_core300d.lib<br />opencv_datasets300d.lib<br />opencv_dpm300d.lib<br />opencv_face300d.lib<br />opencv_features2d300d.lib<br />opencv_flann300d.lib<br />opencv_hal300d.lib<br />opencv_highgui300d.lib<br />opencv_imgcodecs300d.lib<br />opencv_imgproc300d.lib<br />opencv_line_descriptor300d.lib<br />opencv_ml300d.lib<br />opencv_objdetect300d.lib<br />opencv_optflow300d.lib<br />opencv_photo300d.lib<br />opencv_reg300d.lib<br />opencv_rgbd300d.lib<br />opencv_saliency300d.lib<br />opencv_shape300d.lib<br />opencv_stereo300d.lib<br />opencv_stitching300d.lib<br />opencv_superres300d.lib<br />opencv_surface_matching300d.lib<br />opencv_text300d.lib<br />opencv_tracking300d.lib<br />opencv_ts300d.lib<br />opencv_video300d.lib<br />opencv_videoio300d.lib<br />opencv_videostab300d.lib<br />opencv_xfeatures2d300d.lib<br />opencv_ximgproc300d.lib<br />opencv_xobjdetect300d.lib<br />opencv_xphoto300d.lib<br /> | opencv_aruco300.lib<br />opencv_bgsegm300.lib<br />opencv_bioinspired300.lib<br />opencv_calib3d300.lib<br />opencv_ccalib300.lib<br />opencv_core300.lib<br />opencv_datasets300.lib<br />opencv_dpm300.lib<br />opencv_face300.lib<br />opencv_features2d300.lib<br />opencv_flann300.lib<br />opencv_hal300.lib<br />opencv_highgui300.lib<br />opencv_imgcodecs300.lib<br />opencv_imgproc300.lib<br />opencv_line_descriptor300.lib<br />opencv_ml300.lib<br />opencv_objdetect300.lib<br />opencv_optflow300.lib<br >opencv_photo300.lib<br />opencv_reg300.lib<br />opencv_rgbd300.lib<br />opencv_saliency300.lib<br />opencv_shape300.lib<br />opencv_stereo300.lib<br />opencv_stitching300.lib<br />opencv_superres300.lib<br />opencv_surface_matching300.lib<br />opencv_text300.lib<br />opencv_tracking300.lib<br />opencv_ts300.lib<br />opencv_video300.lib<br />opencv_videoio300.lib<br />opencv_videostab300.lib<br />opencv_xfeatures2d300.lib<br />opencv_ximgproc300.lib<br />opencv_xobjdetect300.lib<br />opencv_xphoto300.lib |
 
 
+# Create an OpenCV Application
 
 
 
