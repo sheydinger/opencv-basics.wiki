@@ -110,16 +110,15 @@ You have an OpenCV application that won't build or run.
 Your app should work!
 
 # Sample Code
-   ` #include <opencv2/opencv.hpp>
+```C++
+#include <opencv2/opencv.hpp>
 
-    using namespace cv;
+using namespace cv;
 
-    int main( int argc, char** argv )
-    {
-        Mat myMat = Mat::eye(3, 3, CV_64F);
-        std::cout << myMat;
-    }`
- 	
-
- 
+int main( int argc, char** argv )
+{
+    Mat myMat = Mat::eye(3, 3, CV_64F);
+    std::cout << myMat;
+}
+```
 	
