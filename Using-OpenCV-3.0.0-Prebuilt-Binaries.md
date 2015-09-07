@@ -3,11 +3,9 @@ The OpenCV [Installation in Windows](http://docs.opencv.org/3.0.0/d3/d52/tutoria
 
 ## 1. Download
 **To Do**
-
 Navigate to the [Downloads](http://opencv.org/downloads.html) page and click OpenCV for Windows under Version 3.0
 
 **Result**
-
 You have the file c:\Users\<username>\Downloads\opencv-3.0.0.exe.  It is a 269MB download.
 
 ## 2. Install
