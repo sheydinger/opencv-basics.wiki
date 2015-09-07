@@ -160,18 +160,10 @@ You have an OpenCV application that won't build or run.
 | Linker, Input, Additional Dependencies | Copy all of the *.lib files from the table below from either the debug or release column, as appropriate |
 | Debugging, Environment                 | PATH=C:\opencv-3.0.0-fromGit\opencv\MyBuild_vs2010_x86_300\install\x86\vc11\bin;%PATH%      |
 
- 	
-**Result**  
-Your app should work!
-
 
 | Debug | Release |
 | ------------- |------------|
 | opencv_aruco300d.lib<br />opencv_bgsegm300d.lib<br />opencv_bioinspired300d.lib<br />opencv_calib3d300d.lib<br />opencv_ccalib300d.lib<br />opencv_core300d.lib<br />opencv_datasets300d.lib<br />opencv_dpm300d.lib<br />opencv_face300d.lib<br />opencv_features2d300d.lib<br />opencv_flann300d.lib<br />opencv_hal300d.lib<br />opencv_highgui300d.lib<br />opencv_imgcodecs300d.lib<br />opencv_imgproc300d.lib<br />opencv_line_descriptor300d.lib<br />opencv_ml300d.lib<br />opencv_objdetect300d.lib<br />opencv_optflow300d.lib<br />opencv_photo300d.lib<br />opencv_reg300d.lib<br />opencv_rgbd300d.lib<br />opencv_saliency300d.lib<br />opencv_shape300d.lib<br />opencv_stereo300d.lib<br />opencv_stitching300d.lib<br />opencv_superres300d.lib<br />opencv_surface_matching300d.lib<br />opencv_text300d.lib<br />opencv_tracking300d.lib<br />opencv_ts300d.lib<br />opencv_video300d.lib<br />opencv_videoio300d.lib<br />opencv_videostab300d.lib<br />opencv_xfeatures2d300d.lib<br />opencv_ximgproc300d.lib<br />opencv_xobjdetect300d.lib<br />opencv_xphoto300d.lib<br /> | opencv_aruco300.lib<br />opencv_bgsegm300.lib<br />opencv_bioinspired300.lib<br />opencv_calib3d300.lib<br />opencv_ccalib300.lib<br />opencv_core300.lib<br />opencv_datasets300.lib<br />opencv_dpm300.lib<br />opencv_face300.lib<br />opencv_features2d300.lib<br />opencv_flann300.lib<br />opencv_hal300.lib<br />opencv_highgui300.lib<br />opencv_imgcodecs300.lib<br />opencv_imgproc300.lib<br />opencv_line_descriptor300.lib<br />opencv_ml300.lib<br />opencv_objdetect300.lib<br />opencv_optflow300.lib<br >opencv_photo300.lib<br />opencv_reg300.lib<br />opencv_rgbd300.lib<br />opencv_saliency300.lib<br />opencv_shape300.lib<br />opencv_stereo300.lib<br />opencv_stitching300.lib<br />opencv_superres300.lib<br />opencv_surface_matching300.lib<br />opencv_text300.lib<br />opencv_tracking300.lib<br />opencv_ts300.lib<br />opencv_video300.lib<br />opencv_videoio300.lib<br />opencv_videostab300.lib<br />opencv_xfeatures2d300.lib<br />opencv_ximgproc300.lib<br />opencv_xobjdetect300.lib<br />opencv_xphoto300.lib |
 
-
-
-
-
-
-  
+**Result**  
+Your app should work!
