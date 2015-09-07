@@ -1,0 +1,76 @@
+# Obtain OpenCV Source from GitHub
+
+The Itseez GitHub page contains all source for all versions of OpenCV.  Additionally you can download the contributed functionality.
+
+_The pre-built binares for Windows for opencv-3.0.0 do not include binaries for Visual Studio 2010.  With a local copy of source from GitHub you can build opencv-3.0.0 and make applications using Visual Studio 2010._
+
+### 1. Download OpenCV Source
+Below you'll obtain a local copy of source for both the base opencv and opencv_contrib repositories.
+
+**To Do**  
+* Open a command prompt window.
+* mkdir c:\opencv-fromGit
+* cd c:\opencv-fromGit
+* git clone https://github.com/Itseez/opencv.git
+* git clone https://github.com/Itseez/opencv_contrib.git
+
+**Results**  
+The last two steps clone two different repositories to your system, including the basic OpenCV modules and the contributed modules, respectively.  The opencv.git clone is comparable to the source that you get when you download the pre-built Windows binaries.  Since a local Git clone contains all versions of a repository, the clones contain source for all versions of OpenCV.
+
+Note the resulting directory structure:
+
+    c:\opencv-fromGit
+        \opencv
+            .git
+            \3rdparty
+            \include
+            \modules
+            \samples
+                \android
+                \cpp
+                \data
+                <more>
+
+
+### 2. Checkout version 3.0.0
+
+The \opencv and \opencv_contrib directories contain checked out source for a specific version of OpenCV.  We want specifically 3.0.0.  To determine the versions of opencv and opencv_contrib that are available in the clone you can use the `git tag` git command.  To checkout 3.0.0 do the following:
+
+**To Do**
+* cd c:\opencv-fromGit\opencv
+* git checkout 3.0.0
+* cd c:\opencv-fromGit\opencv_contrib
+* git checkout 3.0.0
+
+**Results**
+
+
+
+### Create OpenCV.sln
+
+Here we use CMAKE to create a Visual Studio solution file that tells Visual Studio how to compile OpenCV.  Below I suggest a best practice of using a path name for the resulting binaries that includes the version of Visual Studio, processor type (x86 or x64) and OpenCV version (3.0.0) for which the .sln file was generated.
+
+**To Do**
+* Open the CMAKE GUI and specify the following:
+* - Where is the source code: C:\opencv-fromGit\opencv
+* - Where to build the binaries: C:\opencv-fromGit\opencv\MyBuild_vs2010_x86_300
+* - Current Generator: Visual Studio 10 2010
+* Press Configure and wait.
+* Change OPENCV_EXTRA_MODULES_PATH to c:\opencv-fromGit\opencv_contrib\modules.
+* OPTIONAL: Check that the VTK_DIR file points to your local VTK binaries. 
+* Press Configure (again).
+* Press Generate.
+
+_Note that the Itseez [Itseez Git page](https://github.com/Itseez) has an opencv_extra repository.  However, the OPENCV_EXTRA_MODULES_PATH field should point to opencv_contrib, not opencv_extra._
+
+If you have downloaded and compiled the Visualization Toolkit you can also build the OpenCV viz module by providing the path in the VTK_DIR field.
+
+
+
+
+
+**Results**
+
+
+
+
