@@ -1,22 +1,20 @@
 # Installing OpenCV
-The OpenCV [Installation in Windows](http://docs.opencv.org/3.0.0/d3/d52/tutorial_windows_install.html) page includes instructions for "Installation by Using the Pre-Built Libraries".  However, I use the following closely related but slightly different steps as an alternative.
-
-As an active community OpenCV changes rapidly.  I've found that I need to have multiple versions installed at once, primarily to keep old code working since things seem to move around a lot between versions.  Thus, I've interjected some suggestions beyond those provided on the OpenCV website that suggest ways of working better with multiple projects that depend on different versions of OpenCV on your system.
+The OpenCV [Installation in Windows](http://docs.opencv.org/3.0.0/d3/d52/tutorial_windows_install.html) page includes instructions for "Installation by Using the Pre-Built Libraries".  However, I use the following closely related but slightly different steps as an alternative as they make it easier to have multiple versions of OpenCV installed and used at the same time.
 
 ### 1. Download Prebuilt Binaries and Source
 **To Do**  
 * Navigate to the OpenCV [Downloads](http://opencv.org/downloads.html) page and click "OpenCV for Windows" under Version 3.0.
 
 **Results**  
-You have the file c:\\Users\\_username_\\Downloads\\opencv-3.0.0.exe.  It is a 269MB download.
+You have the file c:\\Users\\_username_\\Downloads\\opencv-3.0.0.exe.  It is a 269MB download that includes not just the prebuilt binaries, but their source code as well.
 
-### 2. Install the OpenCV 
+### 2. "Install" OpenCV 
 **To Do**  
 * Run the opencv-3.0.0.exe file.
 * Specify the "Extract to" directory as: c:\\
 
 **Results**  
-You have a folder c:\\opencv on your hard drive.
+You have a folder c:\\opencv on your hard drive.  It is now "installed".  There appears to be no installation related changes to the registry.  Everything is under c:\\opencv.
 
 ### 3. Rename the opencv folder
 This step is optional.
@@ -25,27 +23,59 @@ This step is optional.
 * Rename C:\\opencv to c:\\opencv-3.0.0
 
 **Results**  
-Your OpenCV folder is now specific to the version of OpenCV you just installed.  I recommended this in case you eventually want to have multiple versions of OpenCV installed on your system.
+I recommended this in case you eventually want to have multiple versions of OpenCV installed on your system.
 
 The hierarchy of the folder is:
 
+    c:\opencv-3.0.0
+        \build
+            \x64
+                \vc11
+                \vc12
+            \x86
+                \vc11
+                \vc12
+        \sources
+            more
 
-<ul>
-<li>c:\\opencv-3.0.0</li>
+Each of the vc11 and vc12 directories contain:
 
-  <ul>
-  <li>
-    \build
-  </li>
-  </ul>
+    \bin
+        \opencv_world300.dll
+        \opencv_world300d.dll
+    \lib
+        \opencv_ts300.lib
+        \opencv_ts300d.lib
+        \opencv_world300.lib
+        \opencv_world300d.lib
 
-</ul>
-  
-  
-\x64  
+The .dll and .lib files that end with "d" are debug versions.  The files without "d" at the end are release versions.
 
 
 ### 4. Set the PATH variable
-I recommend that you DO NOT do this!  The OpenCV website says you should because your application must be able to find the OpenCV dll's to run in Visual Studio.  However, if you want to have multiple versions installed later I recommend that you don't set the PATH variable from Windows.  Instead, I recommend setting it in Visual Studio.
+I recommend that you DO NOT do this!  The OpenCV website says you should because your application must be able to find the OpenCV dll's to run in Visual Studio.  However, if you want to have multiple versions of OpenCV installed later I recommend that you don't set the PATH variable from Windows.
 
-Of course, you may choose to use the OpenCV website recommended workflow and change the path.
+Instead, I recommend setting it in Visual Studio project properties so that you can enable each project to use a different version of OpenCV.  Instructions are below.
+
+# Using OpenCV in an Application
+Now that OpenCV is installed you can make a Windows application.
+
+### 1. Create a Project with source
+**To Do**  
+* Open Visual Studio and create a new project of type "Win32 Console Application".
+* Check "empty project" on the Addional Options tab.
+* Add a New Item, a C++ source file.
+* Add some code.  A simple example is included below.
+
+**Results**  
+You have an OpenCV application that won't build or run.
+
+### 2. Modify the Project Properties
+**To Do**  
+* Right click on the project in the File Explorer window in Visual Studio.
+* Choose the tabs and properties as shown below and provide the information into the Additional Settings column.
+
+
+
+
+
