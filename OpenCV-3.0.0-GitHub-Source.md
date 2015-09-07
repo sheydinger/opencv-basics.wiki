@@ -65,12 +65,14 @@ _Note that the Itseez [Itseez Git page](https://github.com/Itseez) has an opencv
 
 If you have downloaded and compiled the Visualization Toolkit you can also build the OpenCV viz module by providing the path in the VTK_DIR field.
 
-
-
-
-
 **Results**
+You should have a file c:\opencv-fromGit\MyBuild_vs2010_x86_300\OpenCV.sln.  Though you have cloned two repositories, opencv and opencv_contrib, the single OpenCV.sln is sufficient to compile from both repositories.
 
 
+### Compile OpenCV in Visual Studio
 
+**To Do**
+* Open Visual Studio Express 2010.
+* File > Open project/Solutoin > C:\opencv-fromGit\opencv\MyBuild_vs2010_x86_300\OpenCV.sln.
+* Right click on the ALL_BUILD project and choose Build.  Do this for both Debug and Release modes.
 
