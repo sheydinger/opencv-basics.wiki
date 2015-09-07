@@ -74,6 +74,7 @@ You have an OpenCV application that won't build or run.
 **To Do**  
 * Right click on the project in the File Explorer window in Visual Studio.
 * Choose the tabs and properties as shown below and provide the information into the Additional Settings column.
+* Run your app.
 
 **WARNING** Change x86 to x64 for 64-bit builds, vc11 to vc12 for Visual Studio 2013, and pick the release or debug lib files as appropriate.
 
@@ -105,10 +106,20 @@ You have an OpenCV application that won't build or run.
 
 </table>
  	
- 	
+**Result**  
+Your app should work!
+
+# Sample Code
+   ` #include <opencv2/opencv.hpp>
+
+    using namespace cv;
+
+    int main( int argc, char** argv )
+    {
+        Mat myMat = Mat::eye(3, 3, CV_64F);
+        std::cout << myMat;
+    }`
  	
 
  
 	
-
-
