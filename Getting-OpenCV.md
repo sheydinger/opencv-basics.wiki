@@ -8,7 +8,7 @@ There are plenty of examples online about installing OpenCV and compiling, but t
 * OS: **Windows 7**
 * Date of this writing: **September 2015**
 
-Before proceeding you should obtain Visual Studio from the [Microsoft Download Center](http://www.microsoft.com/en-us/download/windows.aspx).  For reference see the Visual Studio [version history](https://en.wikipedia.org/wiki/Microsoft_Visual_Studio#History).  (I use Visual Studio Express 2010.)  Note that the Express Editions don't support (at least not easily if at all) building 64-bit applications.
+Before proceeding you should obtain Visual Studio from the [Microsoft Download Center](http://www.microsoft.com/en-us/download/windows.aspx).  For reference see the Visual Studio [version history](https://en.wikipedia.org/wiki/Microsoft_Visual_Studio#History).  (I have used Visual Studio Express 2010 but ran into some compile errors when compiling the extra modules.  The compile worked flawlessly with [Microsoft Visual Studio Express 2012 for Windows Desktop](http://www.microsoft.com/en-us/download/details.aspx?id=34673).)  Note that the Express Editions don't support (at least not easily if at all) building 64-bit applications.
 
 ## Options for Getting OpenCV 3.0.0
 There are at least three ways that you can use OpenCV 3.0.0 on Windows:
