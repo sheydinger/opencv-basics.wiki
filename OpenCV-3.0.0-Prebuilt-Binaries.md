@@ -31,6 +31,9 @@ The hierarchy of the folder is:
 
     c:\opencv-3.0.0
         \build
+            \include
+                \opencv2
+                   opencv.hpp
             \x64
                 \vc11
                 \vc12
