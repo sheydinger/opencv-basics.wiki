@@ -66,16 +66,18 @@ Here we use CMAKE to create a Visual Studio solution file that tells Visual Stud
 * - Where to build the binaries: C:/opencv-fromGit/opencv/MyBuild_vs2010_x86_300
 * - Press Configure.  Use the generator "Visual Studio 10 2010" and "default native compilers".
 * Change OPENCV_EXTRA_MODULES_PATH to c:\opencv-fromGit\opencv_contrib\modules.
-* OPTIONAL: Check that the VTK_DIR file points to your local VTK binaries. 
+* OPTIONAL: Check that the VTK_DIR file points to your local VTK binaries IF you have downloaded and compiled the Visualization Toolkit.
 * Press Configure (again).
 * Press Generate.
 
 **Important Notes**
 * _Note that the Itseez [Itseez Git page](https://github.com/Itseez) has an opencv_extra repository.  However, the OPENCV_EXTRA_MODULES_PATH field should point to opencv_contrib, not opencv_extra.  OpenCV apparently moves things around between versions._
 
+* Some steps of using CMAKE can be problematic if you are behind a proxy, specifically if you see messages relating to downloading IPPV (Intel Integrated Performance Primatives).  The problems go away if you are connected straight to the internet, not behind a proxy.
+
 * After the first Configure step you only have BUILD_opencv_* fields for the main OpenCV modules.  You don't see BUILD_opencv_* for the extra modules until you specify the OPENCV_EXTRA_MODULES_PATH and configure the second time.
 
-* If you have downloaded and compiled the Visualization Toolkit you can also build the OpenCV viz module by providing the path in the VTK_DIR field.  
+* If you have downloaded and compiled the Visualization Toolkit you can also build the OpenCV viz module by providing the path in the VTK_DIR field.  Most likely it will be blank.  That's OK, you just won't be able to use the viz module to render 3D scenes.
 
 * By default the configuration does NOT build the convenient opencv_world, rather building all modules independently.  I have the VTK and compile the viz module, and the opencv_world build doesn't appear to work when using the viz module so I recommend not selecting BUILD_opencv_world.
 
@@ -164,6 +166,9 @@ You have an OpenCV application that won't build or run.
 | Debug | Release |
 | ------------- |------------|
 | opencv_aruco300d.lib<br />opencv_bgsegm300d.lib<br />opencv_bioinspired300d.lib<br />opencv_calib3d300d.lib<br />opencv_ccalib300d.lib<br />opencv_core300d.lib<br />opencv_datasets300d.lib<br />opencv_dpm300d.lib<br />opencv_face300d.lib<br />opencv_features2d300d.lib<br />opencv_flann300d.lib<br />opencv_hal300d.lib<br />opencv_highgui300d.lib<br />opencv_imgcodecs300d.lib<br />opencv_imgproc300d.lib<br />opencv_line_descriptor300d.lib<br />opencv_ml300d.lib<br />opencv_objdetect300d.lib<br />opencv_optflow300d.lib<br />opencv_photo300d.lib<br />opencv_reg300d.lib<br />opencv_rgbd300d.lib<br />opencv_saliency300d.lib<br />opencv_shape300d.lib<br />opencv_stereo300d.lib<br />opencv_stitching300d.lib<br />opencv_superres300d.lib<br />opencv_surface_matching300d.lib<br />opencv_text300d.lib<br />opencv_tracking300d.lib<br />opencv_ts300d.lib<br />opencv_video300d.lib<br />opencv_videoio300d.lib<br />opencv_videostab300d.lib<br />opencv_xfeatures2d300d.lib<br />opencv_ximgproc300d.lib<br />opencv_xobjdetect300d.lib<br />opencv_xphoto300d.lib<br /> | opencv_aruco300.lib<br />opencv_bgsegm300.lib<br />opencv_bioinspired300.lib<br />opencv_calib3d300.lib<br />opencv_ccalib300.lib<br />opencv_core300.lib<br />opencv_datasets300.lib<br />opencv_dpm300.lib<br />opencv_face300.lib<br />opencv_features2d300.lib<br />opencv_flann300.lib<br />opencv_hal300.lib<br />opencv_highgui300.lib<br />opencv_imgcodecs300.lib<br />opencv_imgproc300.lib<br />opencv_line_descriptor300.lib<br />opencv_ml300.lib<br />opencv_objdetect300.lib<br />opencv_optflow300.lib<br >opencv_photo300.lib<br />opencv_reg300.lib<br />opencv_rgbd300.lib<br />opencv_saliency300.lib<br />opencv_shape300.lib<br />opencv_stereo300.lib<br />opencv_stitching300.lib<br />opencv_superres300.lib<br />opencv_surface_matching300.lib<br />opencv_text300.lib<br />opencv_tracking300.lib<br />opencv_ts300.lib<br />opencv_video300.lib<br />opencv_videoio300.lib<br />opencv_videostab300.lib<br />opencv_xfeatures2d300.lib<br />opencv_ximgproc300.lib<br />opencv_xobjdetect300.lib<br />opencv_xphoto300.lib |
+| opencv_viz300d.lib| opencv_viz300.lib|
+
+Note: Only include the viz lib files if you have actually downloaded and compiled the Visualization Toolkit and further built opencv_viz300.lib or opencv_viz300d.lib.
 
 **Result**  
 Your app should work!
