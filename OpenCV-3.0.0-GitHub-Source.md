@@ -2,7 +2,7 @@
 
 The Itseez GitHub page contains all source for all versions of OpenCV.  Additionally you can download the contributed functionality.
 
-_The pre-built binares for Windows for opencv-3.0.0 do not include binaries for Visual Studio 2010.  With a local copy of source from GitHub you can build opencv-3.0.0 and make applications using Visual Studio 2010._
+_The pre-built binares for Windows for opencv-3.0.0 do not include binaries for Visual Studio 2010.  With a local copy of source from GitHub you can build opencv-3.0.0 and make applications using Visual Studio 2010.  The instructions below have been tried with VS2010, 2012, and 2015.  2012 and later are believe to work well.  VS2010 had some compile errors (somewhat easy to fix) with a few of the contributed modules, but otherwise worked._
 
 ### 1. Download OpenCV Source
 Below you'll obtain a local copy of source for both the base opencv and opencv_contrib repositories.
