@@ -172,3 +172,14 @@ Note: Only include the viz lib files if you have actually downloaded and compile
 
 **Result**  
 Your app should work!
+
+**Alternate**  
+Alternatively, you may have chosen to build opencv without opencv_contrib.  Instead of the full list of *.lib files above, you will only have the *.lib files in the table below.  If you haven't built the contributed modules then you should only add the shortened list of *.lib files to your Visual Studio application project.
+
+| Debug | Release |
+| ------------- |------------|
+| opencv_calib3d300d.lib<br >opencv_core300d.lib<br >opencv_features2d300d.lib<br >opencv_flann300d.lib<br >opencv_hal300d.lib<br >opencv_highgui300d.lib<br >opencv_imgcodecs300d.lib<br >opencv_imgproc300d.lib<br >opencv_ml300d.lib<br >opencv_objdetect300d.lib<br >opencv_photo300d.lib<br >opencv_shape300d.lib<br >opencv_stitching300d.lib<br >opencv_superres300d.lib<br >opencv_ts300d.lib<br >opencv_video300d.lib<br >opencv_videoio300d.lib<br >opencv_videostab300d.lib | opencv_calib3d300.lib<br >opencv_core300.lib<br >opencv_features2d300.lib<br >opencv_flann300.lib<br >opencv_hal300.lib<br >opencv_highgui300.lib<br >opencv_imgcodecs300.lib<br >opencv_imgproc300.lib<br >opencv_ml300.lib<br >opencv_objdetect300.lib<br >opencv_photo300.lib<br >opencv_shape300.lib<br >opencv_stitching300.lib<br >opencv_superres300.lib<br >opencv_ts300.lib<br >opencv_video300.lib<br >opencv_videoio300.lib<br >opencv_videostab300.lib |
+
+
+
+
